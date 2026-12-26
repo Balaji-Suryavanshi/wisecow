@@ -17,3 +17,11 @@ Reports total requests, 404 errors, status codes, top pages and top IPs, and sav
 To analyse the Wisecow ingress logs:
 
 `kubectl logs -n ingress-nginx deploy/ingress-nginx-controller | Out-File ingress.log -Encoding utf8`
+
+## Screenshots
+
+### Health checker
+![Health checker](screenshots/health.jpeg)
+
+### Log analyzer
+![Log analyzer](screenshots/logs.jpeg)
